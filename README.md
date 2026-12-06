@@ -20,6 +20,7 @@ Constantly evolving through passion and creativity.
 
 ### Mathematical Foundations
 
+![Mathematical Modelling](https://img.shields.io/badge/Mathematical_Modelling-483D8B?style=for-the-badge)
 ![Statistics](https://img.shields.io/badge/Statistics-228B22?style=for-the-badge)
 ![Linear Algebra](https://img.shields.io/badge/Linear_Algebra-8A2BE2?style=for-the-badge)
 ![Optimization](https://img.shields.io/badge/Optimization-483D8B?style=for-the-badge)
