@@ -1,4 +1,4 @@
-Jambo👋. Meet MWangi!
+Jambo👋. Meet MWANGI!
 
 * For his legacy, he uses mathematics, business and tech to solve real world problems.
 * For the soul, he does art/ rather tries to do it consistently and studies human behavior psychology.
