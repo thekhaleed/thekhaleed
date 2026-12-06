@@ -1,9 +1,9 @@
-Jambo👋,
+Jambo👋. Meet MWangi!
 
-* For my legacy, I use mathematics, business and tech to solve real world problems.
-* For my soul, I do art and study human behavior psychology.
-* For my body, I watch what I eat, move and practice calisthenics.
-* For my clients, I make it happen! Whatever it is, let's talk business!
+* For his legacy, he uses mathematics, business and tech to solve real world problems.
+* For the soul, he does art/ rather tries to do it consistently and studies human behavior psychology.
+* For the body, he watch what I eat, move and practice calisthenics.
+* For his clients, he make it happen! Whatever it is, let's talk business!
   
 Constantly evolving through passion and creativity.
 
